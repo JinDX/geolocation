@@ -239,9 +239,9 @@
           Using `maximumAge` as cache control
         </h3>
         <p>
-          By default, the API always attempts to return a cached position so
-          long as it has a previously acquired position. In this example, we
-          accept a position whose age is no greater than 10 minutes. If the
+          By default, `maximumAge` is 0, so the API requests a fresh position.
+          This example sets `maximumAge` to 600,000 milliseconds to allow
+          a cached position less than 10 minutes old. If the
           user agent does not have a fresh enough cached position object, it
           automatically acquires a new position.
         </p>
